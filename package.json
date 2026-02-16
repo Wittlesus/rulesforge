@@ -1,0 +1,41 @@
+{
+  "name": "rulesforge",
+  "version": "1.0.0",
+  "description": "Analyze any codebase and generate optimized AI coding rules for Claude Code, Cursor, Copilot, and more",
+  "main": "src/index.js",
+  "bin": {
+    "rulesforge": "bin/rulesforge.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "echo 'no linter configured'"
+  },
+  "keywords": [
+    "claude-code",
+    "cursor",
+    "cursorrules",
+    "claude-md",
+    "agents-md",
+    "copilot",
+    "ai-coding",
+    "developer-tools",
+    "cli",
+    "code-analysis",
+    "ai-rules",
+    "coding-assistant"
+  ],
+  "author": "Wittlesus",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Wittlesus/rulesforge"
+  },
+  "homepage": "https://github.com/Wittlesus/rulesforge",
+  "dependencies": {
+    "commander": "^13.1.0",
+    "fast-glob": "^3.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
