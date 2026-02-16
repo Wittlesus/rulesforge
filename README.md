@@ -1,5 +1,8 @@
 # RulesForge
 
+[![npm version](https://img.shields.io/npm/v/rulesforge.svg)](https://www.npmjs.com/package/rulesforge)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 > Analyze any codebase and generate optimized AI coding rules for Claude Code, Cursor, Copilot, and more.
 
 Your AI coding assistant is only as good as its context. RulesForge scans your project — frameworks, conventions, patterns, dependencies — and generates tailored rules files that make AI understand your codebase.
@@ -43,6 +46,23 @@ Claude Code's built-in `/init` generates a basic CLAUDE.md. RulesForge goes deep
 | Framework-specific rules | Generic | React hooks, Next.js App Router, Express middleware, etc. |
 | Security rules | No | Stack-specific security best practices |
 | Quality score | No | Rate your existing rules coverage |
+
+## Example Output
+
+```
+RulesForge v1.0.0
+
+Scanning myproject...✓
+Found: typescript (72%), javascript (28%), npm, vitest, react, next.js
+Conventions: camelCase, single quotes, no semicolons, aliases imports
+
+✓ Created CLAUDE.md (42 rules)
+✓ Created .cursorrules (38 rules)
+✓ Created AGENTS.md (12 rules)
+✓ Created .github/copilot-instructions.md (24 rules)
+
+Generated 4 files with 116 rules total
+```
 
 ## Options
 
@@ -116,6 +136,13 @@ cd rulesforge
 npm install
 npm test
 ```
+
+## Related Tools
+
+- **[DepScope](https://github.com/Wittlesus/depscope)** — Check the health of your npm dependencies before AI touches them
+- **[ScopeGuard](https://github.com/Wittlesus/scopeguard)** — Prevent AI scope creep with automated session tracking
+- **[mcp-shipkit](https://github.com/Wittlesus/mcp-shipkit)** — Scaffold MCP servers for Claude Desktop in minutes
+- **[MyUru](https://github.com/Wittlesus/myuru)** — Orchestrate multiple AI agents working in parallel
 
 ## License
 
